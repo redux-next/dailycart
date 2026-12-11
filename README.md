@@ -814,6 +814,8 @@ npm run build
 
 Resolve all build and lint errors before publishing.
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/redux-next/dailycart?utm_source=readme&utm_medium=badge)
+
 ### Deployment Through Netlify
 
 1. Open the Netlify dashboard.
