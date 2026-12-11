@@ -271,6 +271,8 @@ The interface prioritizes a compact, user-friendly mobile experience without com
 
 DailyCart follows a modern web application architecture.
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/redux-next/dailycart?utm_source=readme&utm_medium=badge)
+
 ```text
                     DailyCart
                         |
@@ -813,8 +815,6 @@ npm run build
 ```
 
 Resolve all build and lint errors before publishing.
-
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/redux-next/dailycart?utm_source=readme&utm_medium=badge)
 
 ### Deployment Through Netlify
 
